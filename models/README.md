@@ -27,7 +27,7 @@ Evaluation was performed on 183 test images.
 
 The final trained model (60.2 MB) is hosted on Google Drive.
 
-[Download best_regularized_model.keras](https://drive.google.com/file/d/1FRuJwwYUJ80pUX2Qp4wGm_gBGKTS0BQe/view?usp=sharing)
+[Download final_model.keras](https://drive.google.com/file/d/1FRuJwwYUJ80pUX2Qp4wGm_gBGKTS0BQe/view?usp=sharing)
 
 ## Model Usage
 
